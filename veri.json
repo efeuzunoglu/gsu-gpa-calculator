@@ -11,15 +11,13 @@
           {"ad": "ECON103 Matematik Analiz", "kredi": 4},
           {"ad": "ECON117 Sosyal Bilimlere Giriş", "kredi": 4},
           {"ad": "ECON121 Metodoloji I", "kredi": 2},
-          {"ad": "ECON119 Betimsel İstatistik", "kredi": 4},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "ECON119 Betimsel İstatistik", "kredi": 4}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "ECON104 Çok Değişkenli Analiz", "kredi": 7},
           {"ad": "ECON102 Makroiktisat I", "kredi": 7},
           {"ad": "ECON114 Metodoloji II", "kredi": 3},
-          {"ad": "ECON108 Mikroiktisat I", "kredi": 7},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "ECON108 Mikroiktisat I", "kredi": 7}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "ECON215 Mikroiktisat II", "kredi": 5},
@@ -82,6 +80,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -114,16 +114,14 @@
           {"ad": "G111 Matematik I", "kredi": 6},
           {"ad": "G129 Genel İşletme", "kredi": 5},
           {"ad": "G131 Finansal Muhasebe I", "kredi": 6},
-          {"ad": "G187 Metodoloji I", "kredi": 3},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "G187 Metodoloji I", "kredi": 3}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "G112 Matematik II", "kredi": 6},
           {"ad": "G114 İstatistik", "kredi": 5},
           {"ad": "G124 Sosyoloji", "kredi": 5},
           {"ad": "G132 Finansal Muhasebe II", "kredi": 5},
-          {"ad": "G188 Metodoloji II", "kredi": 3},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "G188 Metodoloji II", "kredi": 3}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "G213 Uygulamalı İstatistik", "kredi": 6},
@@ -197,6 +195,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -229,16 +229,14 @@
           {"ad": "SP121 Sosyolojiye Giriş", "kredi": 6},
           {"ad": "SP163 Anayasa Hukuku I", "kredi": 5},
           {"ad": "SP183 Metodoloji I", "kredi": 2},
-          {"ad": "ECON191 İktisada Giriş", "kredi": 5},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "ECON191 İktisada Giriş", "kredi": 5}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "SP102 Siyaset Bilimi", "kredi": 6},
           {"ad": "SP130 Türkiye Siyasal Hayatı", "kredi": 6},
           {"ad": "SP144 Siyasal Tarih I", "kredi": 5},
           {"ad": "SP164 Anayasa Hukuku II", "kredi": 5},
-          {"ad": "SP184 Metodoloji II", "kredi": 2},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "SP184 Metodoloji II", "kredi": 2}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "SP201 Siyasal Düşünceler Tarihi I", "kredi": 6},
@@ -338,6 +336,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -372,8 +372,7 @@
           {"ad": "RI103 Genel Sosyoloji", "kredi": 3},
           {"ad": "RI113 Siyasal Tarih", "kredi": 4},
           {"ad": "RI116 Uluslararası İlişkilere Giriş", "kredi": 4},
-          {"ad": "RI109 Metodoloji I", "kredi": 2},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "RI109 Metodoloji I", "kredi": 2}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "RI106 Siyaset Sosyolojisi", "kredi": 4},
@@ -381,8 +380,7 @@
           {"ad": "RI122 Makroekonomi", "kredi": 4},
           {"ad": "RI114 Siyasal Tarih II", "kredi": 5},
           {"ad": "RI120 Metodoloji II", "kredi": 2},
-          {"ad": "RI111 Uluslararası Siyasi Gündem I", "kredi": 5},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "RI111 Uluslararası Siyasi Gündem I", "kredi": 5}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "RI201 Siyasal Düşünceler Tarihi I", "kredi": 4},
@@ -506,6 +504,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -542,8 +542,7 @@
           {"ad": "HUK191 Genel Kamu Hukuku I", "kredi": 3},
           {"ad": "HUK195 Hukuk Metodolojisi", "kredi": 2},
           {"ad": "FRA105 Mesleki Fransızca I: Hukuka Giriş", "kredi": 5},
-          {"ad": "HUK131 Sanat, Toplum ve Hukuk", "kredi": 2},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "HUK131 Sanat, Toplum ve Hukuk", "kredi": 2}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "HUK112 Türk Anayasa Hukuku", "kredi": 5},
@@ -553,7 +552,6 @@
           {"ad": "HUK102 Roma Hukuku II", "kredi": 2},
           {"ad": "FRA106 Mesleki Fransızca II", "kredi": 2},
           {"ad": "HUK130 Sosyoloji", "kredi": 2},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "HUK192 Genel Kamu Hukuku II", "kredi": 3}
         ],
         "3. Yarıyıl (Güz)": [
@@ -671,6 +669,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -705,16 +705,14 @@
           {"ad": "ING116 Fizik I", "kredi": 5},
           {"ad": "ING111 Ekonominin Temelleri", "kredi": 4},
           {"ad": "INF112 Programlamaya Giriş", "kredi": 4},
-          {"ad": "INF113 Bilgisayar Mühendisliğine Giriş", "kredi": 4},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "INF113 Bilgisayar Mühendisliğine Giriş", "kredi": 4}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "ING107 Matematik II", "kredi": 7},
           {"ad": "ING117 Fizik II", "kredi": 5},
           {"ad": "INF114 İleri Bilgisayar Programlama", "kredi": 5},
           {"ad": "INF116 Bilgisayar Sistemlerine Giriş", "kredi": 5},
-          {"ad": "CNT120 Girişimcilik ve Kariyer Planlama", "kredi": 2},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "CNT120 Girişimcilik ve Kariyer Planlama", "kredi": 2}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "ING251 Yüksek Matematik I", "kredi": 4},
@@ -790,6 +788,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -823,8 +823,7 @@
           {"ad": "ING127 Kimya", "kredi": 4},
           {"ad": "IND102 Endüstri Mühendisliğine Giriş", "kredi": 4},
           {"ad": "CNT108 Mühendislik Etiği", "kredi": 2},
-          {"ad": "CNT109 Ekonomiye Giriş", "kredi": 3},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "CNT109 Ekonomiye Giriş", "kredi": 3}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "ING107 Matematik II", "kredi": 7},
@@ -832,8 +831,7 @@
           {"ad": "ING134 Python ile Bilgisayar Programlama", "kredi": 5},
           {"ad": "ING145 Teknik Resim", "kredi": 4},
           {"ad": "CNT120 Kariyer Planlama", "kredi": 2},
-          {"ad": "CNT110 Muhasebeye Giriş", "kredi": 3},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "CNT110 Muhasebeye Giriş", "kredi": 3}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "ING253 Yüksek Matematik I", "kredi": 5},
@@ -906,6 +904,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -940,15 +940,13 @@
           {"ad": "MAT115 Matematiğin Temelleri", "kredi": 8},
           {"ad": "MAT116 Analitik Geometri", "kredi": 8},
           {"ad": "MAT131 Bilgisayar Programlama I", "kredi": 3},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
           {"ad": "ATA001 Atatürk İlkeleri ve İnkılap Tarihi I", "kredi": 2}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "MAT102 Tek Değişkenli Analiz II", "kredi": 8},
           {"ad": "MAT106 Ayrık Matematik", "kredi": 8},
           {"ad": "MAT132 Bilgisayar Programlama II", "kredi": 3},
-          {"ad": "MAT162 Doğrusal Cebir I", "kredi": 8},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "MAT162 Doğrusal Cebir I", "kredi": 8}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "MAT201 Seriler ve Çok Değişkenli Fonksiyonlar", "kredi": 8},
@@ -1003,6 +1001,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -1036,8 +1036,7 @@
           {"ad": "PH111 Felsefeye Giriş I", "kredi": 6},
           {"ad": "PH129 Sözlü Argümantasyon I", "kredi": 2},
           {"ad": "PH133 Yazılı İfade I", "kredi": 2},
-          {"ad": "PH139 Eski Yunanca I (Seçmeli)", "kredi": 4},
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2}
+          {"ad": "PH139 Eski Yunanca I (Seçmeli)", "kredi": 4}
         ],
         "2. Yarıyıl (Bahar)": [
           {"ad": "PH102 Antik Felsefe Tarihi II", "kredi": 6},
@@ -1045,8 +1044,7 @@
           {"ad": "PH112 Felsefeye Giriş II", "kredi": 6},
           {"ad": "PH130 Sözlü Argümantasyon II", "kredi": 2},
           {"ad": "PH134 Yazılı İfade II", "kredi": 2},
-          {"ad": "PH140 Eski Yunanca II (Seçmeli)", "kredi": 4},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2}
+          {"ad": "PH140 Eski Yunanca II (Seçmeli)", "kredi": 4}
         ],
         "3. Yarıyıl (Güz)": [
           {"ad": "PH201 Ortaçağ Felsefesi", "kredi": 6},
@@ -1111,6 +1109,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -1139,7 +1139,6 @@
       },
       "Sosyoloji": {
         "1. Yarıyıl (Güz)": [
-          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
           {"ad": "SOC101 Genel Sosyoloji 1", "kredi": 8},
           {"ad": "SOC103 Psikolojiye Giriş", "kredi": 6},
           {"ad": "SOC111 Dilbilim Yöntemi I", "kredi": 2},
@@ -1147,7 +1146,6 @@
           {"ad": "SOC173 Hukukun Temel Kavramları", "kredi": 6}
         ],
         "2. Yarıyıl (Bahar)": [
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "SOC102 Genel Sosyoloji II", "kredi": 8},
           {"ad": "SOC109 Felsefi Sorunlara Giriş", "kredi": 6},
           {"ad": "SOC112 Dilbilim Yöntemi II", "kredi": 2},
@@ -1218,6 +1216,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},
@@ -1366,7 +1366,6 @@
           {"ad": "COM110 Hukukun Temel Kavramları", "kredi": 4},
           {"ad": "COM132 Kültür Tarihi", "kredi": 5},
           {"ad": "COM134 İletişim Mesleklerine Giriş", "kredi": 3},
-          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "COM102 Temel Programlama II (Seçmeli)", "kredi": 3},
           {"ad": "COM116 Mitoloji (Seçmeli)", "kredi": 3},
           {"ad": "COM146 Kariyer Planlama (Seçmeli)", "kredi": 2},
@@ -1503,6 +1502,8 @@
           {"ad": "CC314 Kültür Mirası", "kredi": 3}
         ],
         "Yabancı Dil Dersleri": [
+          {"ad": "FLF101 Fransızca Cef B2.1 Akademik", "kredi": 2},
+          {"ad": "FLF201 Fransızca Cef B2.2 Akademik", "kredi": 2},
           {"ad": "FLE101 İngilizce A1-A2.1", "kredi": 2},
           {"ad": "FLE102 İngilizce B1.1", "kredi": 2},
           {"ad": "FLE103 İngilizce B2.1", "kredi": 2},

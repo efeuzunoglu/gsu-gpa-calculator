@@ -8,38 +8,63 @@
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 
         body { font-family: 'Inter', sans-serif; background-color: #f0f2f5; color: #333; margin: 0; padding: 40px 20px; }
-        .container { max-width: 800px; margin: auto; background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .container { max-width: 1200px; margin: auto; background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
         .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #eee; padding-bottom: 20px; }
         .logo { width: 80px; height: auto; margin-bottom: 15px; }
         .header h1 { color: #8a1538; font-size: 32px; margin: 0; font-weight: 700; }
         .header p { color: #666; margin-top: 10px; font-size: 16px; }
-        .form-group { margin-bottom: 20px; }
+        
+        .form-row { display: flex; gap: 20px; margin-bottom: 20px; }
+        .form-group { flex: 1; }
         label { font-weight: 600; color: #444; display: block; margin-bottom: 8px; }
         select { width: 100%; padding: 14px; border-radius: 8px; border: 1px solid #ccc; font-size: 16px; background-color: #f9f9f9; transition: border-color 0.3s; cursor: pointer; }
         select:focus { border-color: #8a1538; outline: none; }
         
-        .flex-group { display: flex; gap: 15px; align-items: flex-end; }
-        .flex-group > div { flex: 1; }
-        .btn-ekle { background-color: #8a1538; color: white; padding: 14px 24px; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; transition: 0.3s; font-weight: 600; height: 50px;}
-        .btn-ekle:hover { background-color: #6d0f2b; }
-        .btn-sil { background-color: #dc3545; color: white; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; font-size: 14px; transition: 0.2s;}
-        .btn-sil:hover { background-color: #c82333; }
-        .btn-donem-sil { background-color: #5a1024; color: white; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; font-size: 14px; transition: 0.2s; width: 100%;}
-        .btn-donem-sil:hover { background-color: #3b0a17; }
-        
-        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: #fff; }
-        th { background-color: #e9ecef; color: #333; padding: 14px; text-align: left; font-weight: 600; }
-        th:first-child { border-top-left-radius: 8px; }
-        th:last-child { border-top-right-radius: 8px; }
-        td { padding: 14px; border-bottom: 1px solid #eee; vertical-align: middle; }
+        /* Kart Grid Sistemi */
+        .donem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .donem-kart {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+        }
+        .donem-kart h3 {
+            margin-top: 0;
+            color: #8a1538;
+            border-bottom: 2px solid #fdf3f4;
+            padding-bottom: 10px;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th { background-color: #e9ecef; color: #333; padding: 10px; text-align: left; font-weight: 600; font-size: 14px; border-radius: 4px; }
+        td { padding: 10px 5px; border-bottom: 1px solid #f1f1f1; vertical-align: middle; font-size: 14px; }
         tr:hover { background-color: #f8f9fa; }
-        .donem-baslik { background-color: #fdf3f4; color: #8a1538; font-weight: bold; }
-        .not-input { padding: 10px; width: 100%; border: 1px solid #ddd; border-radius: 6px; }
-        .btn-hesapla { width: 100%; background-color: #f2a900; color: #111; font-size: 18px; font-weight: 700; padding: 16px; border: none; border-radius: 8px; cursor: pointer; margin-top: 30px; transition: 0.3s; }
-        .btn-hesapla:hover { background-color: #e09b00; }
-        .result { margin-top: 30px; font-size: 28px; font-weight: 700; text-align: center; color: #8a1538; padding: 20px; background-color: #fdf3f4; border-radius: 8px; border: 2px dashed #8a1538; }
+        .not-input { padding: 8px; width: 100%; border: 1px solid #ddd; border-radius: 6px; font-size: 13px; }
         
+        .btn-hesapla { width: 100%; background-color: #f2a900; color: #111; font-size: 18px; font-weight: 700; padding: 16px; border: none; border-radius: 8px; cursor: pointer; margin-top: 40px; transition: 0.3s; box-shadow: 0 4px 10px rgba(242, 169, 0, 0.2); }
+        .btn-hesapla:hover { background-color: #e09b00; transform: translateY(-2px); }
+        
+        .hesapla-container {
+            position: sticky;
+            bottom: 20px;
+            z-index: 100;
+        }
+
+        .result { margin-top: 30px; font-size: 28px; font-weight: 700; text-align: center; color: #8a1538; padding: 20px; background-color: #fdf3f4; border-radius: 8px; border: 2px dashed #8a1538; }
         .hata-kutusu { color: #721c24; background-color: #f8d7da; border: 1px solid #f5c6cb; padding: 15px; border-radius: 8px; text-align: left; font-size: 16px; margin-top: 30px; }
+        
+        @media (max-width: 768px) {
+            .form-row { flex-direction: column; gap: 10px; }
+            .donem-grid { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 <body>
@@ -48,71 +73,67 @@
     <div class="header">
         <img src="{{ url_for('static', filename='logo.png') }}" alt="Aslan Logosu" class="logo">
         <h1>GSÜ GPA Hesaplayıcı</h1>
-        <p>Galatasaray Üniversitesi öğrencileri için hızlı ve kolay ortalama hesaplama aracı</p>
+        <p>Hesaplamak istediğiniz derslerin notunu seçin, almadığınız dersleri boş bırakın.</p>
     </div>
 
-    <div class="form-group">
-        <label>Fakülte Seçin</label>
-        <select id="fakulte_sec" onchange="bolumleriGuncelle()">
-            <option value="">-- Önce Fakülte Seçin --</option>
-            {% for fakulte in data.fakulteler.keys() %}
-                <option value="{{ fakulte }}">{{ fakulte }}</option>
-            {% endfor %}
-        </select>
-    </div>
-
-    <div class="form-group">
-        <label>Bölüm Seçin</label>
-        <select id="bolum_sec" onchange="donemleriGuncelle()" disabled>
-            <option value="">-- Önce Fakülte Seçin --</option>
-        </select>
-    </div>
-
-    <div class="form-group flex-group">
-        <div>
-            <label>Dönem Seçin</label>
-            <select id="donem_sec" disabled>
-                <option value="">-- Önce Bölüm Seçin --</option>
+    <div class="form-row">
+        <div class="form-group">
+            <label>Fakülte Seçin</label>
+            <select id="fakulte_sec" onchange="bolumleriGuncelle()">
+                <option value="">-- Önce Fakülte Seçin --</option>
+                {% for fakulte in data.fakulteler.keys() %}
+                    <option value="{{ fakulte }}">{{ fakulte }}</option>
+                {% endfor %}
             </select>
         </div>
-        <button class="btn-ekle" id="btn_ekle" onclick="donemiEkle()" disabled>Dönemi Listeye Ekle</button>
+
+        <div class="form-group">
+            <label>Bölüm Seçin</label>
+            <select id="bolum_sec" onchange="mufredatiGetir()" disabled>
+                <option value="">-- Önce Fakülte Seçin --</option>
+            </select>
+        </div>
     </div>
 
-    <div id="ders_alani" style="display:none;">
-        <table>
-            <thead>
-                <tr>
-                    <th>Ders Adı</th>
-                    <th style="width: 15%;">Kredi</th>
-                    <th style="width: 25%;">Harf Notu</th>
-                    <th style="width: 15%;">İşlem</th>
-                </tr>
-            </thead>
-            <tbody id="ders_listesi">
-            </tbody>
-        </table>
+    <div id="mufredat_alani" style="display:none;">
+        <div id="donem_grid" class="donem-grid">
+            </div>
         
-        <button class="btn-hesapla" onclick="hesapla()">Genel Ortalamamı (GPA) Hesapla</button>
         <div id="sonuc" style="display: none;"></div>
+
+        <div class="hesapla-container">
+            <button class="btn-hesapla" onclick="hesapla()">Genel Ortalamamı (GPA) Hesapla</button>
+        </div>
     </div>
 </div>
 
 <script>
     const veri = {{ data | tojson }};
-    let eklenenDonemler = new Set();
+
+    // Sayfa yüklendiğinde hafızada fakülte/bölüm varsa otomatik getir
+    window.addEventListener('DOMContentLoaded', () => {
+        const sonFakulte = localStorage.getItem('gsu_gpa_son_fakulte');
+        const sonBolum = localStorage.getItem('gsu_gpa_son_bolum');
+        
+        if (sonFakulte) {
+            document.getElementById('fakulte_sec').value = sonFakulte;
+            bolumleriGuncelle();
+            if (sonBolum) {
+                document.getElementById('bolum_sec').value = sonBolum;
+                mufredatiGetir();
+            }
+        }
+    });
 
     function bolumleriGuncelle() {
         const fakulteAdi = document.getElementById("fakulte_sec").value;
         const bolumSelect = document.getElementById("bolum_sec");
-        const donemSelect = document.getElementById("donem_sec");
-        const btnEkle = document.getElementById("btn_ekle");
         
         bolumSelect.innerHTML = '<option value="">-- Bölüm Seçin --</option>';
-        donemSelect.innerHTML = '<option value="">-- Önce Bölüm Seçin --</option>';
-        donemSelect.disabled = true;
-        btnEkle.disabled = true;
+        document.getElementById("mufredat_alani").style.display = "none";
         
         if (fakulteAdi) {
+            localStorage.setItem('gsu_gpa_son_fakulte', fakulteAdi);
             const bolumler = Object.keys(veri.fakulteler[fakulteAdi]);
             bolumler.forEach(bolum => {
                 let opt = document.createElement("option");
@@ -123,171 +144,195 @@
             bolumSelect.disabled = false;
         } else {
             bolumSelect.disabled = true;
+            localStorage.removeItem('gsu_gpa_son_fakulte');
+            localStorage.removeItem('gsu_gpa_son_bolum');
         }
     }
 
-    function donemleriGuncelle() {
+    function mufredatiGetir() {
         const fakulteAdi = document.getElementById("fakulte_sec").value;
         const bolumAdi = document.getElementById("bolum_sec").value;
-        const donemSelect = document.getElementById("donem_sec");
-        const btnEkle = document.getElementById("btn_ekle");
 
-        donemSelect.innerHTML = '<option value="">-- Dönem Seçin --</option>';
-
-        if (bolumAdi) {
-            const donemler = Object.keys(veri.fakulteler[fakulteAdi][bolumAdi]);
-            donemler.forEach(donem => {
-                if (donem !== "Ortak Bölüm Dersleri" && donem !== "Yabancı Dil Dersleri") {
-                    let opt = document.createElement("option");
-                    opt.value = donem;
-                    opt.innerText = donem;
-                    donemSelect.appendChild(opt);
-                }
-            });
-            donemSelect.disabled = false;
-            btnEkle.disabled = false;
-        } else {
-            donemSelect.disabled = true;
-            btnEkle.disabled = true;
-        }
-    }
-
-    function donemiEkle() {
-        const fakulteAdi = document.getElementById("fakulte_sec").value;
-        const bolumAdi = document.getElementById("bolum_sec").value;
-        const donemAdi = document.getElementById("donem_sec").value;
-
-        if (!donemAdi) {
-            alert("Lütfen listeye eklemek için bir dönem seçin.");
+        if (!bolumAdi) {
+            document.getElementById("mufredat_alani").style.display = "none";
             return;
         }
 
-        const donemAnahtari = fakulteAdi + "||" + bolumAdi + "||" + donemAdi;
-        const safeAnahtar = donemAnahtari.replace(/[^a-zA-Z0-9]/g, '_');
+        localStorage.setItem('gsu_gpa_son_bolum', bolumAdi);
 
-        if (eklenenDonemler.has(donemAnahtari)) {
-            alert("Bu dönem zaten listeye eklendi!");
-            return;
-        }
+        const derslerData = veri.fakulteler[fakulteAdi][bolumAdi];
+        const donemler = Object.keys(derslerData).filter(d => d !== "Ortak Bölüm Dersleri" && d !== "Yabancı Dil Dersleri");
 
-        eklenenDonemler.add(donemAnahtari);
-        
-        const dersler = veri.fakulteler[fakulteAdi][bolumAdi][donemAdi];
-        const dersListesi = document.getElementById("ders_listesi");
-        const dersAlani = document.getElementById("ders_alani");
-        document.getElementById("sonuc").style.display = "none";
+        const grid = document.getElementById("donem_grid");
+        grid.innerHTML = "";
 
-        let htmlContent = `<tr class="donem-grup-${safeAnahtar}">
-            <td colspan="3" class="donem-baslik" style="padding-left: 15px;">${donemAdi}</td>
-            <td class="donem-baslik">
-                <button class="btn-donem-sil" onclick="donemiSil('${safeAnahtar}', '${donemAnahtari}')">Dönemi Sil</button>
-            </td>
-        </tr>`;
+        let herDonemZorunluOrtak = [
+            {"ad": "TUR001 Türk Dili I", "kredi": 2},
+            {"ad": "TUR002 Türk Dili II", "kredi": 2},
+            {"ad": "ATA001 Atatürk İlkeleri ve İnkılap Tarihi I", "kredi": 2},
+            {"ad": "ATA002 Atatürk İlkeleri ve İnkılap Tarihi II", "kredi": 2}
+        ];
 
-        let uyariMesaji = "";
-        if (bolumAdi === "Bilgisayar Mühendisliği") {
-            if (donemAdi === "5. Yarıyıl (Güz)") uyariMesaji = "Bu yarıyılda INF kodlu seçmeli derslerden <strong>1 adet</strong> seçilmelidir.";
-            else if (donemAdi === "6. Yarıyıl (Bahar)") uyariMesaji = "Bu yarıyılda INF kodlu seçmeli derslerden <strong>2 adet</strong> seçilmelidir.";
-            else if (donemAdi === "7. Yarıyıl (Güz)") uyariMesaji = "Bu yarıyılda INF kodlu seçmeli derslerden <strong>1 adet</strong> seçilmelidir.";
-            else if (donemAdi === "8. Yarıyıl (Bahar)") uyariMesaji = "Bu yarıyılda INF grubundan <strong>2 adet</strong>, IND grubundan <strong>1 adet</strong> ve CNT grubundan <strong>1 adet</strong> seçmeli ders seçilmelidir.";
-        } else if (bolumAdi === "Endüstri Mühendisliği") {
-            if (donemAdi === "5. Yarıyıl (Güz)") uyariMesaji = "Bu yarıyılda seçmeli (S) derslerden <strong>2 adet</strong> seçilmelidir.";
-            else if (donemAdi === "6. Yarıyıl (Bahar)") uyariMesaji = "Bu yarıyılda seçmeli (S) derslerden <strong>2 adet</strong> seçilmelidir.";
-            else if (donemAdi === "7. Yarıyıl (Güz)") uyariMesaji = "Bu yarıyılda seçmeli (S) derslerden <strong>3 adet</strong> seçilmelidir.";
-            else if (donemAdi === "8. Yarıyıl (Bahar)") uyariMesaji = "Bu yarıyılda <strong>IND grubundan 3 adet</strong> ve <strong>CNT grubundan 1 adet</strong> olmak üzere toplam <strong>4 adet</strong> seçmeli (S) ders seçilmelidir.";
-        } else if (bolumAdi === "Siyaset Bilimi") {
-            if (donemAdi === "3. Yarıyıl (Güz)" || donemAdi === "4. Yarıyıl (Bahar)") uyariMesaji = "Bu yarıyılda <strong>1 adet</strong> seçmeli ders seçilmelidir.";
-        }
+        donemler.forEach(donemAdi => {
+            let safeAnahtar = (fakulteAdi + "_" + bolumAdi + "_" + donemAdi).replace(/[^a-zA-Z0-9]/g, '_');
+            
+            let uyariMesaji = "";
+            if (bolumAdi === "Bilgisayar Mühendisliği") {
+                if (donemAdi === "5. Yarıyıl (Güz)") uyariMesaji = "En fazla <strong>1 adet</strong> INF seçmeli alabilirsiniz.";
+                else if (donemAdi === "6. Yarıyıl (Bahar)") uyariMesaji = "En fazla <strong>2 adet</strong> INF seçmeli alabilirsiniz.";
+                else if (donemAdi === "7. Yarıyıl (Güz)") uyariMesaji = "En fazla <strong>1 adet</strong> INF seçmeli alabilirsiniz.";
+                else if (donemAdi === "8. Yarıyıl (Bahar)") uyariMesaji = "INF'den <strong>2</strong>, IND'den <strong>1</strong>, CNT'den <strong>1</strong> seçmeli alabilirsiniz.";
+            } else if (bolumAdi === "Endüstri Mühendisliği") {
+                if (donemAdi === "5. Yarıyıl (Güz)" || donemAdi === "6. Yarıyıl (Bahar)") uyariMesaji = "En fazla <strong>2 adet</strong> seçmeli alabilirsiniz.";
+                else if (donemAdi === "7. Yarıyıl (Güz)") uyariMesaji = "En fazla <strong>3 adet</strong> seçmeli alabilirsiniz.";
+                else if (donemAdi === "8. Yarıyıl (Bahar)") uyariMesaji = "IND'den <strong>3</strong> ve CNT'den <strong>1</strong> seçmeli alabilirsiniz.";
+            } else if (bolumAdi === "Siyaset Bilimi") {
+                if (donemAdi === "3. Yarıyıl (Güz)" || donemAdi === "4. Yarıyıl (Bahar)") uyariMesaji = "En fazla <strong>1 adet</strong> seçmeli alabilirsiniz.";
+            }
 
-        if (uyariMesaji !== "") {
-            htmlContent += `<tr class="donem-grup-${safeAnahtar}">
-                <td colspan="4" style="background-color: #fff3cd; color: #856404; font-size: 14px; padding: 10px 15px;">
-                    <strong>Bilgi:</strong> ${uyariMesaji}
-                </td>
-            </tr>`;
-        }
-        
-        dersler.forEach((ders, index) => {
-            let rowId = "ders-" + Date.now() + "-" + index;
-            htmlContent += `<tr id="${rowId}" class="donem-grup-${safeAnahtar}">
-                <td><strong>${ders.ad}</strong></td>
-                <td>${ders.kredi}</td>
-                <td>
-                    <select class="not-input" data-kredi="${ders.kredi}">
-                        <option value="-1">Not Seçin</option>
-                        ${Object.keys(veri.harf_notlari).map(h => `<option value="${veri.harf_notlari[h]}">${h}</option>`).join('')}
-                    </select>
-                </td>
-                <td><button class="btn-sil" onclick="dersiSil('${rowId}')">Sil</button></td>
-            </tr>`;
-        });
+            let kartHTML = `<div class="donem-kart" data-donem="${donemAdi}" data-bolum="${bolumAdi}" id="kart-${safeAnahtar}">
+                <h3>${donemAdi}</h3>`;
+            
+            if (uyariMesaji !== "") {
+                kartHTML += `<div style="background-color: #fff3cd; color: #856404; font-size: 13px; padding: 8px; margin-bottom: 12px; border-radius: 4px;"><strong>Kural:</strong> ${uyariMesaji}</div>`;
+            }
 
-        let ekstraDersler = [];
-        if (veri.fakulteler[fakulteAdi][bolumAdi]["Ortak Bölüm Dersleri"]) ekstraDersler = ekstraDersler.concat(veri.fakulteler[fakulteAdi][bolumAdi]["Ortak Bölüm Dersleri"]);
-        if (veri.fakulteler[fakulteAdi][bolumAdi]["Yabancı Dil Dersleri"]) ekstraDersler = ekstraDersler.concat(veri.fakulteler[fakulteAdi][bolumAdi]["Yabancı Dil Dersleri"]);
-
-        if (ekstraDersler.length > 0) {
-            let baslikId = "ekstra-" + Date.now();
-            htmlContent += `<tr class="donem-grup-${safeAnahtar}">
-                <td colspan="4" style="background-color: #f1f3f5; font-size: 14px; text-align: center; cursor: pointer; font-weight: bold; padding: 12px; border: 1px dashed #ccc;" onclick="const el = document.getElementById('gizli-${baslikId}'); el.style.display = (el.style.display === 'none') ? 'table-row-group' : 'none';">
-                    ⬇ Bu Yarıyıla Yabancı Dil / Ortak Bölüm Dersi Ekle ⬇
-                </td>
-            </tr>`;
-            htmlContent += `<tbody id="gizli-${baslikId}" style="display: none;">`;
-            ekstraDersler.forEach((ders, index) => {
-                let rowId = "ekstra-ders-" + Date.now() + "-" + index;
-                htmlContent += `<tr id="${rowId}" class="donem-grup-${safeAnahtar}">
-                    <td style="color: #444;">${ders.ad}</td>
-                    <td>${ders.kredi}</td>
+            kartHTML += `<table>
+                <thead><tr><th>Ders Adı</th><th style="width: 15%;">Kredi</th><th style="width: 30%;">Not</th></tr></thead>
+                <tbody>`;
+            
+            // 1. Ana Dersler
+            derslerData[donemAdi].forEach((ders) => {
+                kartHTML += `<tr class="ana-ders">
+                    <td><strong>${ders.ad}</strong></td>
+                    <td style="text-align: center;">${ders.kredi}</td>
                     <td>
-                        <select class="not-input" data-kredi="${ders.kredi}">
-                            <option value="-1">Not Seçin</option>
+                        <select class="not-input" data-kredi="${ders.kredi}" data-bolum="${bolumAdi}" data-donem="${donemAdi}" data-ders="${ders.ad}">
+                            <option value="-1">Seç</option>
                             ${Object.keys(veri.harf_notlari).map(h => `<option value="${veri.harf_notlari[h]}">${h}</option>`).join('')}
                         </select>
                     </td>
-                    <td><button class="btn-sil" onclick="dersiSil('${rowId}')">Sil</button></td>
                 </tr>`;
             });
-            htmlContent += `</tbody>`;
-        }
-        
-        dersListesi.insertAdjacentHTML('beforeend', htmlContent);
-        dersAlani.style.display = "block";
+
+            // 2. TUR / ATA Kodlu Dersler
+            let baslikTurAtaId = "turata-" + safeAnahtar;
+            kartHTML += `<tr>
+                <td colspan="3" style="background-color: #fdfaf2; font-size: 12px; text-align: center; cursor: pointer; font-weight: bold; padding: 10px; border: 1px dashed #e6ae41; color: #b07d1a; border-radius: 6px;" onclick="const el = document.getElementById('gizli-${baslikTurAtaId}'); el.style.display = (el.style.display === 'none') ? 'table-row-group' : 'none';">
+                    ⬇ TUR ve ATA Derslerini Ekle (Tıkla) ⬇
+                </td>
+            </tr>
+            <tbody id="gizli-${baslikTurAtaId}" style="display: none;">`;
+            herDonemZorunluOrtak.forEach((ders) => {
+                kartHTML += `<tr>
+                    <td style="color: #555; font-size: 13px;">${ders.ad}</td>
+                    <td style="text-align: center; font-size: 13px;">${ders.kredi}</td>
+                    <td>
+                        <select class="not-input" data-kredi="${ders.kredi}" data-bolum="${bolumAdi}" data-donem="${donemAdi}" data-ders="${ders.ad}">
+                            <option value="-1">Seç</option>
+                            ${Object.keys(veri.harf_notlari).map(h => `<option value="${veri.harf_notlari[h]}">${h}</option>`).join('')}
+                        </select>
+                    </td>
+                </tr>`;
+            });
+            kartHTML += `</tbody>`;
+
+            // 3. Yabancı Dil Dersleri
+            if (derslerData["Yabancı Dil Dersleri"] && derslerData["Yabancı Dil Dersleri"].length > 0) {
+                let baslikYabanciDilId = "yabancidil-" + safeAnahtar;
+                kartHTML += `<tr>
+                    <td colspan="3" style="background-color: #f1f5f9; font-size: 12px; text-align: center; cursor: pointer; font-weight: bold; padding: 10px; border: 1px dashed #adb5bd; color: #495057; border-radius: 6px;" onclick="const el = document.getElementById('gizli-${baslikYabanciDilId}'); el.style.display = (el.style.display === 'none') ? 'table-row-group' : 'none';">
+                        ⬇ Yabancı Dil Derslerini Ekle (Tıkla) ⬇
+                    </td>
+                </tr>
+                <tbody id="gizli-${baslikYabanciDilId}" style="display: none;">`;
+                derslerData["Yabancı Dil Dersleri"].forEach((ders) => {
+                    kartHTML += `<tr>
+                        <td style="color: #555; font-size: 13px;">${ders.ad}</td>
+                        <td style="text-align: center; font-size: 13px;">${ders.kredi}</td>
+                        <td>
+                            <select class="not-input" data-kredi="${ders.kredi}" data-bolum="${bolumAdi}" data-donem="${donemAdi}" data-ders="${ders.ad}">
+                                <option value="-1">Seç</option>
+                                ${Object.keys(veri.harf_notlari).map(h => `<option value="${veri.harf_notlari[h]}">${h}</option>`).join('')}
+                            </select>
+                        </td>
+                    </tr>`;
+                });
+                kartHTML += `</tbody>`;
+            }
+
+            // 4. Ortak Bölüm Dersleri
+            if (derslerData["Ortak Bölüm Dersleri"] && derslerData["Ortak Bölüm Dersleri"].length > 0) {
+                let baslikOrtakId = "ortak-" + safeAnahtar;
+                kartHTML += `<tr>
+                    <td colspan="3" style="background-color: #f8f9fa; font-size: 12px; text-align: center; cursor: pointer; font-weight: bold; padding: 10px; border: 1px dashed #ced4da; color: #495057; border-radius: 6px;" onclick="const el = document.getElementById('gizli-${baslikOrtakId}'); el.style.display = (el.style.display === 'none') ? 'table-row-group' : 'none';">
+                        ⬇ Ortak Bölüm Derslerini Ekle (Tıkla) ⬇
+                    </td>
+                </tr>
+                <tbody id="gizli-${baslikOrtakId}" style="display: none;">`;
+                derslerData["Ortak Bölüm Dersleri"].forEach((ders) => {
+                    if (ders.ad.includes("TUR001") || ders.ad.includes("TUR002") || ders.ad.includes("ATA001") || ders.ad.includes("ATA002")) return;
+                    
+                    kartHTML += `<tr>
+                        <td style="color: #555; font-size: 13px;">${ders.ad}</td>
+                        <td style="text-align: center; font-size: 13px;">${ders.kredi}</td>
+                        <td>
+                            <select class="not-input" data-kredi="${ders.kredi}" data-bolum="${bolumAdi}" data-donem="${donemAdi}" data-ders="${ders.ad}">
+                                <option value="-1">Seç</option>
+                                ${Object.keys(veri.harf_notlari).map(h => `<option value="${veri.harf_notlari[h]}">${h}</option>`).join('')}
+                            </select>
+                        </td>
+                    </tr>`;
+                });
+                kartHTML += `</tbody>`;
+            }
+
+            kartHTML += `</tbody></table></div>`;
+            grid.insertAdjacentHTML('beforeend', kartHTML);
+        });
+
+        // Hafızada kayıtlı notlar varsa select'leri doldur
+        const kayitliNotlar = JSON.parse(localStorage.getItem('gsu_gpa_kayitli_notlar') || '{}');
+        document.querySelectorAll('.not-input').forEach(select => {
+            const benzersizAnahtar = `${select.dataset.bolum}||${select.dataset.donem}||${select.dataset.ders}`;
+            if (kayitliNotlar[benzersizAnahtar] !== undefined) {
+                select.value = kayitliNotlar[benzersizAnahtar];
+            }
+        });
+
+        document.getElementById("mufredat_alani").style.display = "block";
+        document.getElementById("sonuc").style.display = "none";
     }
 
-    function donemiSil(safeAnahtar, gercekAnahtar) {
-        const satirlar = document.querySelectorAll(`.donem-grup-${safeAnahtar}`);
-        satirlar.forEach(satir => satir.remove());
-        eklenenDonemler.delete(gercekAnahtar);
-        document.getElementById("sonuc").style.display = "none";
-        
-        if (document.getElementById("ders_listesi").children.length === 0) {
-            document.getElementById("ders_alani").style.display = "none";
+    // Event Delegation: Not alanındaki herhangi bir select değiştiğinde otomatik kaydet
+    document.getElementById('donem_grid').addEventListener('change', function(e) {
+        if (e.target.classList.contains('not-input')) {
+            const kayitliNotlar = JSON.parse(localStorage.getItem('gsu_gpa_kayitli_notlar') || '{}');
+            const benzersizAnahtar = `${e.target.dataset.bolum}||${e.target.dataset.donem}||${e.target.dataset.ders}`;
+            
+            if (e.target.value === "-1") {
+                delete kayitliNotlar[benzersizAnahtar]; // Not temizlendiyse hafızadan da sil
+            } else {
+                kayitliNotlar[benzersizAnahtar] = e.target.value; // Değilse kaydet
+            }
+            
+            localStorage.setItem('gsu_gpa_kayitli_notlar', JSON.stringify(kayitliNotlar));
         }
-    }
-
-    function dersiSil(rowId) {
-        document.getElementById(rowId).remove();
-        document.getElementById("sonuc").style.display = "none";
-        
-        if (document.getElementById("ders_listesi").children.length === 0) {
-            document.getElementById("ders_alani").style.display = "none";
-        }
-    }
+    });
 
     function hesapla() {
         let hataMesaji = "";
-        eklenenDonemler.forEach(gercekAnahtar => {
-            const parcalar = gercekAnahtar.split("||");
-            const bolumAdi = parcalar[1];
-            const donemAdi = parcalar[2];
-            const safeAnahtar = gercekAnahtar.replace(/[^a-zA-Z0-9]/g, '_');
-            const satirlar = document.querySelectorAll(`.donem-grup-${safeAnahtar}`);
+        const kartlar = document.querySelectorAll('.donem-kart');
+        
+        kartlar.forEach(kart => {
+            const bolumAdi = kart.dataset.bolum;
+            const donemAdi = kart.dataset.donem;
             let secmeliSayisi = 0;
             let infSecmeli = 0;
             let indSecmeli = 0;
             let cntSecmeli = 0;
 
+            const satirlar = kart.querySelectorAll('.ana-ders');
             satirlar.forEach(satir => {
                 const selectEl = satir.querySelector('.not-input');
                 if (selectEl && selectEl.value !== "-1") {
@@ -297,46 +342,69 @@
                         if (dersAdi.startsWith("INF")) infSecmeli++;
                         else if (dersAdi.startsWith("IND")) indSecmeli++;
                         else if (dersAdi.startsWith("CNT")) cntSecmeli++;
-                        else bolumSecmeli++; // Diğer bölümler için genel
                     }
                 }
             });
 
             if (bolumAdi === "Bilgisayar Mühendisliği") {
-                if (donemAdi === "5. Yarıyıl (Güz)" && infSecmeli > 1) hataMesaji += `• Bilgisayar Müh. 5. Yarıyıl için max 1 adet INF seçmeli.<br>`;
-                if (donemAdi === "6. Yarıyıl (Bahar)" && infSecmeli > 2) hataMesaji += `• Bilgisayar Müh. 6. Yarıyıl için max 2 adet INF seçmeli.<br>`;
-                if (donemAdi === "7. Yarıyıl (Güz)" && infSecmeli > 1) hataMesaji += `• Bilgisayar Müh. 7. Yarıyıl için max 1 adet INF seçmeli.<br>`;
+                if (donemAdi === "5. Yarıyıl (Güz)" && infSecmeli > 1) hataMesaji += `• Bilgisayar Müh. <strong>5. Yarıyıl</strong> için fazla INF seçmeli girdiniz.<br>`;
+                if (donemAdi === "6. Yarıyıl (Bahar)" && infSecmeli > 2) hataMesaji += `• Bilgisayar Müh. <strong>6. Yarıyıl</strong> için fazla INF seçmeli girdiniz.<br>`;
+                if (donemAdi === "7. Yarıyıl (Güz)" && infSecmeli > 1) hataMesaji += `• Bilgisayar Müh. <strong>7. Yarıyıl</strong> için fazla INF seçmeli girdiniz.<br>`;
                 if (donemAdi === "8. Yarıyıl (Bahar)") {
-                    if (infSecmeli > 2 || indSecmeli > 1 || cntSecmeli > 1 || secmeliSayisi > 4) hataMesaji += `• Bilgisayar Müh. 8. Yarıyıl kuralları aşıldı.<br>`;
+                    if (infSecmeli > 2 || indSecmeli > 1 || cntSecmeli > 1 || secmeliSayisi > 4) hataMesaji += `• Bilgisayar Müh. <strong>8. Yarıyıl</strong> seçmeli kotalarını aştınız.<br>`;
                 }
             } else if (bolumAdi === "Endüstri Mühendisliği") {
-                if ((donemAdi === "5. Yarıyıl (Güz)" || donemAdi === "6. Yarıyıl (Bahar)") && secmeliSayisi > 2) hataMesaji += `• Endüstri Müh. ${donemAdi} için max 2 adet seçmeli.<br>`;
-                if (donemAdi === "7. Yarıyıl (Güz)" && secmeliSayisi > 3) hataMesaji += `• Endüstri Müh. 7. Yarıyıl için max 3 adet seçmeli.<br>`;
-                if (donemAdi === "8. Yarıyıl (Bahar)" && (indSecmeli > 3 || cntSecmeli > 1 || secmeliSayisi > 4)) hataMesaji += `• Endüstri Müh. 8. Yarıyıl kuralları aşıldı.<br>`;
+                if ((donemAdi === "5. Yarıyıl (Güz)" || donemAdi === "6. Yarıyıl (Bahar)") && secmeliSayisi > 2) hataMesaji += `• Endüstri Müh. <strong>${donemAdi}</strong> için max 2 seçmeli girebilirsiniz.<br>`;
+                if (donemAdi === "7. Yarıyıl (Güz)" && secmeliSayisi > 3) hataMesaji += `• Endüstri Müh. <strong>7. Yarıyıl</strong> için max 3 seçmeli girebilirsiniz.<br>`;
+                if (donemAdi === "8. Yarıyıl (Bahar)" && (indSecmeli > 3 || cntSecmeli > 1 || secmeliSayisi > 4)) hataMesaji += `• Endüstri Müh. <strong>8. Yarıyıl</strong> seçmeli kotalarını aştınız.<br>`;
             } else if (bolumAdi === "Siyaset Bilimi") {
-                if ((donemAdi === "3. Yarıyıl (Güz)" || donemAdi === "4. Yarıyıl (Bahar)") && secmeliSayisi > 1) hataMesaji += `• Siyaset Bilimi ${donemAdi} için max 1 adet seçmeli.<br>`;
+                if ((donemAdi === "3. Yarıyıl (Güz)" || donemAdi === "4. Yarıyıl (Bahar)") && secmeliSayisi > 1) hataMesaji += `• Siyaset Bilimi <strong>${donemAdi}</strong> için max 1 seçmeli girebilirsiniz.<br>`;
             }
         });
 
+        const sonucAlani = document.getElementById("sonuc");
+
         if (hataMesaji !== "") {
-            document.getElementById("sonuc").style.display = "block";
-            document.getElementById("sonuc").className = "hata-kutusu";
-            document.getElementById("sonuc").innerHTML = `<strong>HATA:</strong><br>${hataMesaji}`;
+            sonucAlani.style.display = "block";
+            sonucAlani.className = "hata-kutusu";
+            sonucAlani.innerHTML = `<strong>HATA! Seçmeli Ders Kuralları Aşıldı:</strong><br><br>${hataMesaji}<br><span style="font-size:14px; font-weight:normal;">Lütfen fazla girdiğiniz derslerin notunu <strong>'Seç'</strong> durumuna geri getirin.</span>`;
             return;
         }
 
         const notInputs = document.querySelectorAll(".not-input");
         let toplamPuan = 0; let toplamKredi = 0;
+        
         notInputs.forEach(input => {
             const puan = parseFloat(input.value);
             const kredi = parseFloat(input.dataset.kredi);
-            if (puan !== -1) { toplamPuan += (puan * kredi); toplamKredi += kredi; }
+            if (puan !== -1) { 
+                toplamPuan += (puan * kredi); 
+                toplamKredi += kredi; 
+            }
         });
 
-        document.getElementById("sonuc").style.display = "block";
-        document.getElementById("sonuc").className = "result";
-        document.getElementById("sonuc").innerHTML = toplamKredi > 0 ? `Genel Ortalamanız: ${ (toplamPuan / toplamKredi).toFixed(2) }` : "Lütfen ders notu seçin!";
+        sonucAlani.style.display = "block";
+        sonucAlani.className = "result";
+        if (toplamKredi > 0) {
+            const gpa = (toplamPuan / toplamKredi).toFixed(2);
+            sonucAlani.innerHTML = `Genel Ortalamanız (GPA): <span style="color: #f2a900; background: #8a1538; padding: 5px 15px; border-radius: 8px;">${gpa}</span>`;
+        } else {
+            sonucAlani.innerHTML = "Hesaplama yapmak için en az bir dersin notunu girmelisiniz!";
+        }
+        
+        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
     }
 </script>
+<footer style="margin-top: 60px; padding: 40px; background-color: #1a1a1a; color: #ccc; text-align: center; font-size: 14px; border-radius: 0 0 16px 16px;">
+    <h4 style="color: #fff; margin-bottom: 15px;">GSÜ GPA Hesaplama</h4>
+    <p style="margin-bottom: 20px;">GSÜ öğrencileri için not ortalaması hesaplama aracı.</p>
+    <div style="margin-bottom: 20px;">
+        <a href="mailto:destek@gsu.edu.tr" style="color: #f2a900; text-decoration: none;">✉ developerstudent@gsu.edu.tr</a>
+    </div>
+    <div style="margin-top: 10px;">
+
+    </div>
+    <p style="margin-top: 25px; font-size: 12px;">&copy; 2026 GSÜGPA</p>
+</footer>
 </body>
 </html>
